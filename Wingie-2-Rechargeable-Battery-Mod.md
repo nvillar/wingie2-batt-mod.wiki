@@ -1,6 +1,6 @@
 ## Disclaimer
 
-This page documents the process I followed to modify my Wingie 2 with a built-in rechargeable battery. I am not responsible for any damages that could be caused by anyone trying to carry out this modification. Please be aware that it will certainly void any warranty on your Wingie 2, could easily and permanently damage your device, and potentially other equipment and property. LiPo batteries are notoriously dangerous, and you must be very careful when handling them. Try to source good quality batteries with some form of safety certification (for example: battery Option 1 below is UL certified, Option 2 is not). 
+This page documents the process I followed to modify my Wingie 2 with a built-in rechargeable battery. Anyone using this guide to attempt a similar modification does so at their own risk. I am not responsible for any damages that could be caused by anyone trying to carry out this modification. Please be aware that it will certainly void any warranty on your Wingie 2, could easily and permanently damage your device, and potentially other equipment, property or people. LiPo batteries are notoriously dangerous, and you must be very careful when handling them. Try to source good quality batteries with some form of safety certification (for example: battery Option 1 below is UL certified, Option 2 is not). 
 
 I would highly recommend that you only attempt to do this if you are comfortable and experienced working with electronics!
 
