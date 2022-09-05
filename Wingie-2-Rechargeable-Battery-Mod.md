@@ -7,10 +7,13 @@ I would highly recommend that you only attempt to do this if you are comfortable
 ## Parts List
 
 * [Sparkfun LiPo Charger/Booster](https://www.sparkfun.com/products/14411)
-* Thin LiPo battery. It must no thicker than 3.6mm, and must have built-in protection circuitry (particularly under-charge protection): 
+* Thin LiPo battery. 
+    * It must no thicker than 3.6mm, and must have built-in protection circuitry (particularly under-charge protection): 
     * Option 1, used below: [550mAh, 35.5x62x3.2mm](https://www.amazon.com/gp/product/B09DPQD1F8/)
     * Option 2, untested: [500mAh, 34x50x3mm](https://www.amazon.com/gp/product/B0B3MPXG5V/)
-* [**Latching** push-button](https://www.amazon.com/DIYhz-Self-locking-Latching-Button-Switch/dp/B07DWS195R) (Must be latching switch type (not momentary) 7mm max hole diameter recommended)
+* [**Latching** push-button](https://www.amazon.com/DIYhz-Self-locking-Latching-Button-Switch/dp/B07DWS195R) 
+    * Must be latching switch type (not momentary) 
+    * 7mm max hole diameter recommended
 * [Hook-up wire](https://www.amazon.com/Hook-up-Wire-Spool-Set-22AWG/dp/B01LZ6078M/)
 * [Wide Kapton tape](https://www.amazon.com/Polyimide-Tape-Temperature-Electrical-Application/dp/B07HB9M3ZP/)
 * [Double-sided Kapton tape](https://www.amazon.com/Double-Sided-Polyimide-Tape-1Width/dp/B07J5VMMZD/)
