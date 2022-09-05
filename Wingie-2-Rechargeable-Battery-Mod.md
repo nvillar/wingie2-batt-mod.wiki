@@ -50,7 +50,7 @@ The basic idea is to cut the PCB trace from the USB-C connector into the 5V net 
 
 ## Trimming the button pins
 
-The battery and charger will sit in the gap between the back of the PCB and the back half the case. The pins of the through-hole keyboard buttons take up most of this room, so they need to be trimmed down. In this case, the pins within the green area in the picture but if a battery with a different footprint is used (e.g. Option 2), additional pins might need to be trimmed.
+The battery and charger will sit in the gap between the back of the PCB and the back half the case. The pins of the through-hole keyboard buttons take up most of this room, so they need to be trimmed down. In this case, the pins within the green area we’re trimmed. If a battery with a different footprint is used (e.g. Option 2), additional pins might need to be trimmed.
 
 Use flush wire cutters to trim the pins and use calipers to make sure that they are not proud of the PCB by more than 0.7mm (the height of components U7 and U8). 
 
