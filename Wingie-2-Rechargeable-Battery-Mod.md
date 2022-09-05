@@ -10,7 +10,7 @@ I would highly recommend that you only attempt to do this if you are comfortable
 * Thin LiPo battery. It must no thicker than 3.6mm, and must have built-in protection circuitry (particularly under-charge protection): 
     * Option 1, used below: [550mAh, 35.5x62x3.2mm](https://www.amazon.com/gp/product/B09DPQD1F8/)
     * Option 2, untested: [500mAh, 34x50x3mm](https://www.amazon.com/gp/product/B0B3MPXG5V/)
-* [Latching push-button](https://www.amazon.com/DIYhz-Self-locking-Latching-Button-Switch/dp/B07DWS195R) (7mm max hole diameter recommended)
+* [**Latching** push-button](https://www.amazon.com/DIYhz-Self-locking-Latching-Button-Switch/dp/B07DWS195R) (Must be latching switch type (not momentary) 7mm max hole diameter recommended)
 * [Hook-up wire](https://www.amazon.com/Hook-up-Wire-Spool-Set-22AWG/dp/B01LZ6078M/)
 * [Wide Kapton tape](https://www.amazon.com/Polyimide-Tape-Temperature-Electrical-Application/dp/B07HB9M3ZP/)
 * [Double-sided Kapton tape](https://www.amazon.com/Double-Sided-Polyimide-Tape-1Width/dp/B07J5VMMZD/)
@@ -29,7 +29,7 @@ I would highly recommend that you only attempt to do this if you are comfortable
 
 ## Schematic
 
-The basic idea is to cut the PCB trace from the USB-C connector into the 5V net of the Wingie 2 circuit, and installing a battery charger/booster inline with it. The result is that USB power charges the battery, instead of directly powering the circuit. The output of the battery, regulated to 5V, is then connected to the 5V net on the other side of the cut trace. A latching-push button can disable the battery output, turning off the Wingie but allowing the battery to be charged when connected. USB data transfer is unaffected. 
+The basic idea is to cut the PCB trace from the USB-C connector into the 5V net of the Wingie 2 circuit, and install a battery charger/booster across the cut trace. The result is that USB power charges the battery instead of directly powering the circuit. The output of the battery, regulated to 5V, is connected to the 5V net on the circuit-side of the cut trace. A latching push-button switch disables the battery output, turning off the Wingie but allowing the battery to be charged when connected. USB data transfer is unaffected. 
 
 ![image](https://user-images.githubusercontent.com/15879262/188335285-72800000-849b-4ef4-b3ad-1f2f7a54b7fa.png)
 
@@ -42,11 +42,11 @@ The basic idea is to cut the PCB trace from the USB-C connector into the 5V net 
 * Separate the front half of the case
 * Slide the circuit board out of the back half of the case
 
-> Warning: I recommend using a circuit board holder to hold the PCB off the work surface, and avoid putting pressure on the buttons while working on it. The buttons, with their long caps, are easily bent and can be damaged by applying pressure.
+> I recommend using a circuit board holder to hold the PCB off the work surface, and avoid putting pressure on the buttons while working on it. The buttons, with their long caps, are easily bent and can be damaged by applying pressure.
 
 ## Trimming the button pins
 
-The battery and charger will sit in the gap between the back of the PCB and the back half the case. The pins of the through-hole keyboard buttons take up most of this room, so they need to be trimmed down. In this case, the pins within the green area in the picture but if a battery with a different footprint is used, additional pins might need to be trimmed.
+The battery and charger will sit in the gap between the back of the PCB and the back half the case. The pins of the through-hole keyboard buttons take up most of this room, so they need to be trimmed down. In this case, the pins within the green area in the picture but if a battery with a different footprint is used (e.g. Option 2), additional pins might need to be trimmed.
 
 Use flush wire cutters to trim the pins and use calipers to make sure that they are not proud of the PCB by more than 0.7mm (the height of components U7 and U8). 
 
@@ -69,19 +69,19 @@ Use a scalpel to cut the 5V PCB trace at this location. Don't cut too close to t
 
 ## Scrape solder mask
 
-Use the scalpel to carefully scrape away the solder mask and expose a region of copper on either side of the cut trace. These will be the solder points. (Sorry for the out-of-focus image).
+Use the scalpel to carefully scrape away the black solder mask and expose a region of copper on either side of the cut trace. These will be the solder points. (Sorry for the out-of-focus image).
 
 ![image](https://user-images.githubusercontent.com/15879262/188338347-8f6ac308-8ebe-40ee-95cc-bcf2dd3a16ff.png)
 
 ## Solder 5V PCB connections
 
-Solder hookup wires to the 5V connections on either side of the cut trace, on the exposed copper areas - one on the connector side (red wire, pre-cut) and one on the circuit side (orange wire, post-cut). Solder matching ground pair wires. The back of the USB connector shield pads is a convenient place do this. 
+Solder hookup wires to the 5V connections on either side of the cut trace, on the copper areas exposed on the previous step - one on the connector side (red wire, pre-cut) and one on the circuit side (orange wire, post-cut). Solder matching ground pair wires. The back of the USB connector shield pads is a convenient place do this. 
 
 ![image](https://user-images.githubusercontent.com/15879262/188341981-18ae2595-58f5-4662-ab26-f0bf1ff3772d.png)
 
 ## Reduce charging PCB height
 
-Desolder USB and battery connectors from Sparkfun charging PCB to reduce height. Trim the switch level. Maximum height of PCB + components should be around 4mm. 
+Desolder USB and battery connectors from Sparkfun charging board to reduce height. Trim the switch lever with flush cutters, to reduce how far it sticks out. Maximum height of PCB + components should be around 4mm. 
 
 ![image](https://user-images.githubusercontent.com/15879262/188342639-40a0250a-9f5d-4c50-a3db-759d59478331.png)
 
@@ -91,9 +91,9 @@ Using a file, make a small notch on the bottom end of the PCB, along the non sol
 
 ![image](https://user-images.githubusercontent.com/15879262/188342834-44498646-2632-4500-81e5-8c878eefcbc7.png)
 
-## Solder button wires
+## Solder switch wires
 
-Trim button pins closed to the body of the button, to minimize interference with other components when mounted. Solder a pair of wires to the terminals - they should be long enough to go down to the notch, then be routed along the front of the PCB all the way to the top panel where the button will be mounted.
+Trim the switch pins close to the body of the button, to minimize interference with other components when mounted. Solder a pair of wires to the terminals - they should be long enough to go down to the notch, then be routed along the front of the PCB all the way to the top panel where the button will be mounted.
 
 **Leave button in depressed position (terminals conducting). When button is in this position, the Wingie will be OFF. Leaving it off will prevent the Wingie from powering on after completing the next step**.
 
@@ -141,7 +141,7 @@ Replace the enclosure halves and ensure everything fits snugly. Make sure that b
 
 ## Reassemble Wingie 2
 
-Add bottom panel and replace all 10 screws. Wingie 2 is ready to resonate without external power!
+Add bottom panel and replace all 10 screws. Wingie 2 is ready to resonate at the push of a button!
 
 ![image](https://user-images.githubusercontent.com/15879262/188345718-f5fd9dc2-2bce-4066-9349-444f119ed9c0.png)
 
